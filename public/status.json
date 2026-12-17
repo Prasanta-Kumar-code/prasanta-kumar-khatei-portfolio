@@ -1,21 +1,15 @@
 {
   "site": "https://prasanta-kumar-code.github.io/prasanta-kumar-khatei-portfolio/",
-  "day": "2026-12-16",
-  "checkedAt": "2026-12-16T14:34:26.490Z",
+  "day": "2026-12-17",
+  "checkedAt": "2026-12-17T10:01:58.967Z",
   "uptimeDays": 31,
   "successRate": 100,
   "lastCheck": {
     "ok": true,
     "status": 200,
-    "latencyMs": 230
+    "latencyMs": 239
   },
   "history": [
-    {
-      "day": "2026-11-16",
-      "ok": true,
-      "status": 200,
-      "latencyMs": 219
-    },
     {
       "day": "2026-11-17",
       "ok": true,
@@ -189,6 +183,12 @@
       "ok": true,
       "status": 200,
       "latencyMs": 230
+    },
+    {
+      "day": "2026-12-17",
+      "ok": true,
+      "status": 200,
+      "latencyMs": 239
     }
   ]
 }
